@@ -248,7 +248,7 @@
     "title": "Lecturer (1+2yrs) in Applied Economics",
     "country": "Netherlands",
     "score": 33,
-    "deadline": "2026-11-20",
+    "deadline": "2026-12-07",
     "link": "https://nl.linkedin.com/jobs/view/lecturer-1%2B2yrs-in-applied-economics-at-erasmus-university-rotterdam-4492973558",
     "status": "Not started"
   },
@@ -415,6 +415,28 @@
     "score": 29,
     "deadline": "2026-11-17",
     "link": "https://uk.linkedin.com/jobs/view/postdoctoral-researcher-research-economist-ai-robotics-at-ellison-institute-of-technology-oxford-4491580061",
+    "status": "Not started"
+  },
+  {
+    "id": "4495750551",
+    "source": "LinkedIn",
+    "institution": "Wageningen University & Research",
+    "title": "Senior researcher agro-economic modelling of EU Common Agricultural Policy",
+    "country": "Netherlands",
+    "score": 29,
+    "deadline": "2026-12-04",
+    "link": "https://nl.linkedin.com/jobs/view/senior-researcher-agro-economic-modelling-of-eu-common-agricultural-policy-at-wageningen-university-research-4495750551",
+    "status": "Not started"
+  },
+  {
+    "id": "4495760187",
+    "source": "LinkedIn",
+    "institution": "Wageningen University & Research",
+    "title": "Senior researcher agro-economic modelling of EU Common Agricultural Policy",
+    "country": "Netherlands",
+    "score": 29,
+    "deadline": "2026-12-04",
+    "link": "https://nl.linkedin.com/jobs/view/senior-researcher-agro-economic-modelling-of-eu-common-agricultural-policy-at-wageningen-university-research-4495760187",
     "status": "Not started"
   },
   {
@@ -605,6 +627,17 @@
     "status": "Not started"
   },
   {
+    "id": "13100",
+    "source": "EJM",
+    "institution": "Erasmus University Rotterdam",
+    "title": "Lecturer (1+2yrs) in Applied Economics",
+    "country": "Netherlands",
+    "score": 25,
+    "deadline": "2026-12-18",
+    "link": "https://econjobmarket.org/positions/13100",
+    "status": "Not started"
+  },
+  {
     "id": "4461291905",
     "source": "LinkedIn",
     "institution": "CPTE WUR",
@@ -671,6 +704,17 @@
     "status": "Not started"
   },
   {
+    "id": "13097",
+    "source": "EJM",
+    "institution": "Erasmus University Rotterdam",
+    "title": "Postdoc position Inclusive Prosperity Initiative",
+    "country": "Netherlands",
+    "score": 24,
+    "deadline": "2026-12-18",
+    "link": "https://econjobmarket.org/positions/13097",
+    "status": "Not started"
+  },
+  {
     "id": "4461139255",
     "source": "LinkedIn",
     "institution": "Newcastle University",
@@ -701,6 +745,28 @@
     "score": 24,
     "deadline": "2026-10-15",
     "link": "https://uk.linkedin.com/jobs/view/lecturer-or-senior-lecturer-in-cardiovascular-physiology-pharmacology-at-school-of-computer-science-and-engineering-bangor-university-4479834800",
+    "status": "Not started"
+  },
+  {
+    "id": "4494589021",
+    "source": "LinkedIn",
+    "institution": "Utrecht University",
+    "title": "Postdoc within project \u201cMeer uren werkt!\u201d",
+    "country": "Netherlands",
+    "score": 24,
+    "deadline": "2026-11-30",
+    "link": "https://nl.linkedin.com/jobs/view/postdoc-within-project-%E2%80%9Cmeer-uren-werkt%21%E2%80%9D-at-utrecht-university-4494589021",
+    "status": "Not started"
+  },
+  {
+    "id": "4496707886",
+    "source": "LinkedIn",
+    "institution": "OsloMet \u2013 Oslo Metropolitan University",
+    "title": "MSCA Postdoc Fellowships in the Study of Professions: Expertise, Education, Work, Policy, Careers",
+    "country": "Norway",
+    "score": 24,
+    "deadline": "2026-12-01",
+    "link": "https://no.linkedin.com/jobs/view/msca-postdoc-fellowships-in-the-study-of-professions-expertise-education-work-policy-careers-at-oslomet-%E2%80%93-oslo-metropolitan-university-4496707886",
     "status": "Not started"
   },
   {
@@ -825,17 +891,6 @@
     "status": "Not started"
   },
   {
-    "id": "13040",
-    "source": "EJM + EJME",
-    "institution": "Ellison Institute of Technology",
-    "title": "Postdoctoral Researcher/Research Economist",
-    "country": "United Kingdom",
-    "score": 22,
-    "deadline": "2026-11-30",
-    "link": "https://econjobmarket.org/positions/13040",
-    "status": "Not started"
-  },
-  {
     "id": "12955",
     "source": "EJM",
     "institution": "University of Groningen",
@@ -844,6 +899,17 @@
     "score": 22,
     "deadline": "2026-12-15",
     "link": "https://econjobmarket.org/positions/12955",
+    "status": "Not started"
+  },
+  {
+    "id": "13040",
+    "source": "EJM + EJME",
+    "institution": "Ellison Institute of Technology",
+    "title": "Postdoctoral Researcher/Research Economist",
+    "country": "United Kingdom",
+    "score": 22,
+    "deadline": "2026-12-20",
+    "link": "https://econjobmarket.org/positions/13040",
     "status": "Not started"
   },
   {
@@ -1078,6 +1144,17 @@
     "status": "Not started"
   },
   {
+    "id": "4498229370",
+    "source": "LinkedIn",
+    "institution": "Eindhoven University of Technology",
+    "title": "Assistant, Associate and Full Professors in Artificial Intelligence",
+    "country": "Netherlands",
+    "score": 22,
+    "deadline": "2026-12-04",
+    "link": "https://nl.linkedin.com/jobs/view/assistant-associate-and-full-professors-in-artificial-intelligence-at-eindhoven-university-of-technology-4498229370",
+    "status": "Not started"
+  },
+  {
     "id": "12555",
     "source": "EJM + EJME",
     "institution": "Universit\u00e9 Paris-Dauphine",
@@ -1229,6 +1306,39 @@
     "score": 21,
     "deadline": "2026-11-30",
     "link": "https://de.linkedin.com/jobs/view/staff-economist-marketplace-economics-at-getyourguide-4487116773",
+    "status": "Not started"
+  },
+  {
+    "id": "4489131042",
+    "source": "LinkedIn",
+    "institution": "Prime Video & Amazon MGM Studios",
+    "title": "Economist II, Prime Video Hub Science",
+    "country": "United Kingdom",
+    "score": 21,
+    "deadline": "2026-12-01",
+    "link": "https://uk.linkedin.com/jobs/view/economist-ii-prime-video-hub-science-at-prime-video-amazon-mgm-studios-4489131042",
+    "status": "Not started"
+  },
+  {
+    "id": "4495744511",
+    "source": "LinkedIn",
+    "institution": "Utrecht University",
+    "title": "Assistant Professor in Economics (tenure track)",
+    "country": "Netherlands",
+    "score": 21,
+    "deadline": "2026-12-03",
+    "link": "https://nl.linkedin.com/jobs/view/assistant-professor-in-economics-tenure-track-at-utrecht-university-4495744511",
+    "status": "Not started"
+  },
+  {
+    "id": "4499289786",
+    "source": "LinkedIn",
+    "institution": "KU Leuven",
+    "title": "Postdoctoral researcher \u201cBeauty and Inequality: Physical Appearance, Symbolic Bo",
+    "country": "Belgium",
+    "score": 21,
+    "deadline": "2026-12-07",
+    "link": "https://be.linkedin.com/jobs/view/postdoctoral-researcher-%E2%80%9Cbeauty-and-inequality-physical-appearance-symbolic-bo-at-ku-leuven-4499289786",
     "status": "Not started"
   },
   {
@@ -1537,6 +1647,39 @@
     "score": 20,
     "deadline": "2026-11-27",
     "link": "https://uk.linkedin.com/jobs/view/lecturer-in-entrepreneurship-at-university-of-bath-4486799835",
+    "status": "Not started"
+  },
+  {
+    "id": "4496651992",
+    "source": "LinkedIn",
+    "institution": "University of Bath",
+    "title": "Lecturer",
+    "country": "United Kingdom",
+    "score": 20,
+    "deadline": "2026-12-01",
+    "link": "https://uk.linkedin.com/jobs/view/lecturer-at-university-of-bath-4496651992",
+    "status": "Not started"
+  },
+  {
+    "id": "4497145413",
+    "source": "LinkedIn",
+    "institution": "VILNIUS TECH - Vilnius Gediminas Technical University",
+    "title": "Postdoctoral Researcher",
+    "country": "Lithuania",
+    "score": 20,
+    "deadline": "2026-12-03",
+    "link": "https://lt.linkedin.com/jobs/view/postdoctoral-researcher-at-vilnius-tech-vilnius-gediminas-technical-university-4497145413",
+    "status": "Not started"
+  },
+  {
+    "id": "4498416178",
+    "source": "LinkedIn",
+    "institution": "University of Helsinki",
+    "title": "Postdoctoral Researcher in Functional Cancer Genomics",
+    "country": "Finland",
+    "score": 20,
+    "deadline": "2026-12-07",
+    "link": "https://fi.linkedin.com/jobs/view/postdoctoral-researcher-in-functional-cancer-genomics-at-university-of-helsinki-4498416178",
     "status": "Not started"
   },
   {
@@ -1881,17 +2024,6 @@
     "status": "Not started"
   },
   {
-    "id": "4492643228",
-    "source": "LinkedIn",
-    "institution": "Utrecht University",
-    "title": "Postdoctoral researcher in Transnational Retirement across Portugal and Brazil",
-    "country": "Netherlands",
-    "score": 19,
-    "deadline": "2026-11-23",
-    "link": "https://nl.linkedin.com/jobs/view/postdoctoral-researcher-in-transnational-retirement-across-portugal-and-brazil-at-utrecht-university-4492643228",
-    "status": "Not started"
-  },
-  {
     "id": "4486517144",
     "source": "LinkedIn",
     "institution": "Tampere University",
@@ -1911,6 +2043,61 @@
     "score": 19,
     "deadline": "2026-11-26",
     "link": "https://se.linkedin.com/jobs/view/senior-lecturer-in-electrical-engineering-electric-power-engineering-at-university-west-4495016923",
+    "status": "Not started"
+  },
+  {
+    "id": "4490352674",
+    "source": "LinkedIn",
+    "institution": "Analysis Group",
+    "title": "Economist - Native German Speaker",
+    "country": "United Kingdom",
+    "score": 19,
+    "deadline": "2026-12-01",
+    "link": "https://uk.linkedin.com/jobs/view/economist-native-german-speaker-at-analysis-group-4490352674",
+    "status": "Not started"
+  },
+  {
+    "id": "4496279972",
+    "source": "LinkedIn",
+    "institution": "Tampere University",
+    "title": "Postdoctoral Research Fellow (AI and Mechanistic Modelling of Biological Responses) / Tutkijatohtori (teko\u00e4ly ja biologisten vasteiden mekanistinen mallinnus)",
+    "country": "Finland",
+    "score": 19,
+    "deadline": "2026-12-01",
+    "link": "https://fi.linkedin.com/jobs/view/postdoctoral-research-fellow-ai-and-mechanistic-modelling-of-biological-responses-tutkijatohtori-teko%C3%A4ly-ja-biologisten-vasteiden-mekanistinen-mallinnus-at-tampere-university-4496279972",
+    "status": "Not started"
+  },
+  {
+    "id": "4496288554",
+    "source": "LinkedIn",
+    "institution": "Tampere University",
+    "title": "Postdoctoral Research Fellow (Computational Systems Immunology and Multi-omics) / Tutkijatohtori (laskennallinen systeemi-immunologia ja moniomiikkatutkimus)",
+    "country": "Finland",
+    "score": 19,
+    "deadline": "2026-12-01",
+    "link": "https://fi.linkedin.com/jobs/view/postdoctoral-research-fellow-computational-systems-immunology-and-multi-omics-tutkijatohtori-laskennallinen-systeemi-immunologia-ja-moniomiikkatutkimus-at-tampere-university-4496288554",
+    "status": "Not started"
+  },
+  {
+    "id": "4492643228",
+    "source": "LinkedIn",
+    "institution": "Utrecht University",
+    "title": "Postdoctoral researcher in Transnational Retirement across Portugal and Brazil",
+    "country": "Netherlands",
+    "score": 19,
+    "deadline": "2026-12-01",
+    "link": "https://nl.linkedin.com/jobs/view/postdoctoral-researcher-in-transnational-retirement-across-portugal-and-brazil-at-utrecht-university-4492643228",
+    "status": "Not started"
+  },
+  {
+    "id": "4498260067",
+    "source": "LinkedIn",
+    "institution": "Analysis Group",
+    "title": "Economist - Native German Speaker",
+    "country": "Belgium",
+    "score": 19,
+    "deadline": "2026-12-03",
+    "link": "https://be.linkedin.com/jobs/view/economist-native-german-speaker-at-analysis-group-4498260067",
     "status": "Not started"
   },
   {
@@ -2310,17 +2497,6 @@
     "status": "Not started"
   },
   {
-    "id": "4491300607",
-    "source": "LinkedIn",
-    "institution": "Polytechnique Montr\u00e9al",
-    "title": "Professor Canada Impact+ Emerging Leader in Hyperconnected Supply Chains and Logistic Systems",
-    "country": "Canada",
-    "score": 18,
-    "deadline": "2026-11-18",
-    "link": "https://ca.linkedin.com/jobs/view/professor-canada-impact%2B-emerging-leader-in-hyperconnected-supply-chains-and-logistic-systems-at-polytechnique-montr%C3%A9al-4491300607",
-    "status": "Not started"
-  },
-  {
     "id": "4492800089",
     "source": "LinkedIn",
     "institution": "Malt",
@@ -2354,6 +2530,17 @@
     "status": "Not started"
   },
   {
+    "id": "4492188037",
+    "source": "LinkedIn",
+    "institution": "University of Helsinki",
+    "title": "Postdoctoral researcher, Computational Space Physics",
+    "country": "Finland",
+    "score": 18,
+    "deadline": "2026-11-30",
+    "link": "https://fi.linkedin.com/jobs/view/postdoctoral-researcher-computational-space-physics-at-university-of-helsinki-4492188037",
+    "status": "Not started"
+  },
+  {
     "id": "4492367430",
     "source": "LinkedIn",
     "institution": "Utrecht University",
@@ -2362,6 +2549,28 @@
     "score": 18,
     "deadline": "2026-11-30",
     "link": "https://nl.linkedin.com/jobs/view/assistant-professor-in-management-at-utrecht-university-4492367430",
+    "status": "Not started"
+  },
+  {
+    "id": "4491300607",
+    "source": "LinkedIn",
+    "institution": "Polytechnique Montr\u00e9al",
+    "title": "Professor Canada Impact+ Emerging Leader in Hyperconnected Supply Chains and Logistic Systems",
+    "country": "Canada",
+    "score": 18,
+    "deadline": "2026-12-01",
+    "link": "https://ca.linkedin.com/jobs/view/professor-canada-impact%2B-emerging-leader-in-hyperconnected-supply-chains-and-logistic-systems-at-polytechnique-montr%C3%A9al-4491300607",
+    "status": "Not started"
+  },
+  {
+    "id": "4496920989",
+    "source": "LinkedIn",
+    "institution": "University of Helsinki",
+    "title": "Postdoctoral Researcher, Atmospheric Sciences",
+    "country": "Finland",
+    "score": 18,
+    "deadline": "2026-12-02",
+    "link": "https://fi.linkedin.com/jobs/view/postdoctoral-researcher-atmospheric-sciences-at-university-of-helsinki-4496920989",
     "status": "Not started"
   },
   {
@@ -2706,17 +2915,6 @@
     "status": "Not started"
   },
   {
-    "id": "4091930584",
-    "source": "LinkedIn",
-    "institution": "Hammersmith & Fulham Council",
-    "title": "Sessional Lecturer LBHF39234",
-    "country": "United Kingdom",
-    "score": 17,
-    "deadline": "2026-11-10",
-    "link": "https://uk.linkedin.com/jobs/view/sessional-lecturer-lbhf39234-at-hammersmith-fulham-council-4091930584",
-    "status": "Not started"
-  },
-  {
     "id": "4489916447",
     "source": "LinkedIn",
     "institution": "Aalborg University",
@@ -2736,17 +2934,6 @@
     "score": 17,
     "deadline": "2026-11-11",
     "link": "https://uk.linkedin.com/jobs/view/assistant-professor-fixed-term-part-time-at-university-of-nottingham-4489031257",
-    "status": "Not started"
-  },
-  {
-    "id": "4490738944",
-    "source": "LinkedIn",
-    "institution": "Stockholm School of Economics",
-    "title": "Post-doc position at the Center for Wellbeing, Welfare and Happiness at the Stockholm School of Economics (SSE)",
-    "country": "Sweden",
-    "score": 17,
-    "deadline": "2026-11-13",
-    "link": "https://se.linkedin.com/jobs/view/post-doc-position-at-the-center-for-wellbeing-welfare-and-happiness-at-the-stockholm-school-of-economics-sse-at-stockholm-school-of-economics-4490738944",
     "status": "Not started"
   },
   {
@@ -2816,17 +3003,6 @@
     "status": "Not started"
   },
   {
-    "id": "4475043562",
-    "source": "LinkedIn",
-    "institution": "University of the Fraser Valley",
-    "title": "Assistant Professor, Planning, Geography, and Environmental Studies",
-    "country": "Canada",
-    "score": 17,
-    "deadline": "2026-11-28",
-    "link": "https://ca.linkedin.com/jobs/view/assistant-professor-planning-geography-and-environmental-studies-at-university-of-the-fraser-valley-4475043562",
-    "status": "Not started"
-  },
-  {
     "id": "4495375850",
     "source": "LinkedIn",
     "institution": "CHEManager International",
@@ -2835,6 +3011,83 @@
     "score": 17,
     "deadline": "2026-11-28",
     "link": "https://de.linkedin.com/jobs/view/principal-applied-scientist-ad-supply-management-ranking-visibility-all-genders-at-chemanager-international-4495375850",
+    "status": "Not started"
+  },
+  {
+    "id": "4091930584",
+    "source": "LinkedIn",
+    "institution": "Hammersmith & Fulham Council",
+    "title": "Sessional Lecturer LBHF39234",
+    "country": "United Kingdom",
+    "score": 17,
+    "deadline": "2026-12-01",
+    "link": "https://uk.linkedin.com/jobs/view/sessional-lecturer-lbhf39234-at-hammersmith-fulham-council-4091930584",
+    "status": "Not started"
+  },
+  {
+    "id": "4495161249",
+    "source": "LinkedIn",
+    "institution": "ivm",
+    "title": "Full Professor of Business Analytics and Decision Sciences (part-time, 20% (pursuant to \u00a7 99 UG 2002)",
+    "country": "Norway",
+    "score": 17,
+    "deadline": "2026-12-02",
+    "link": "https://no.linkedin.com/jobs/view/full-professor-of-business-analytics-and-decision-sciences-part-time-20%25-pursuant-to-%C2%A7-99-ug-2002-at-ivm-4495161249",
+    "status": "Not started"
+  },
+  {
+    "id": "4492688818",
+    "source": "LinkedIn",
+    "institution": "The University of Sheffield",
+    "title": "Lecturer: Plant-Soil Sciences",
+    "country": "United Kingdom",
+    "score": 17,
+    "deadline": "2026-12-03",
+    "link": "https://uk.linkedin.com/jobs/view/lecturer-plant-soil-sciences-at-the-university-of-sheffield-4492688818",
+    "status": "Not started"
+  },
+  {
+    "id": "4475043562",
+    "source": "LinkedIn",
+    "institution": "University of the Fraser Valley",
+    "title": "Assistant Professor, Planning, Geography, and Environmental Studies",
+    "country": "Canada",
+    "score": 17,
+    "deadline": "2026-12-03",
+    "link": "https://ca.linkedin.com/jobs/view/assistant-professor-planning-geography-and-environmental-studies-at-university-of-the-fraser-valley-4475043562",
+    "status": "Not started"
+  },
+  {
+    "id": "4497532113",
+    "source": "LinkedIn",
+    "institution": "University of Nottingham",
+    "title": "Assistant Professor",
+    "country": "United Kingdom",
+    "score": 17,
+    "deadline": "2026-12-04",
+    "link": "https://uk.linkedin.com/jobs/view/assistant-professor-at-university-of-nottingham-4497532113",
+    "status": "Not started"
+  },
+  {
+    "id": "4490738944",
+    "source": "LinkedIn",
+    "institution": "Stockholm School of Economics",
+    "title": "Post-doc position at the Center for Wellbeing, Welfare and Happiness at the Stockholm School of Economics (SSE)",
+    "country": "Sweden",
+    "score": 17,
+    "deadline": "2026-12-05",
+    "link": "https://se.linkedin.com/jobs/view/post-doc-position-at-the-center-for-wellbeing-welfare-and-happiness-at-the-stockholm-school-of-economics-sse-at-stockholm-school-of-economics-4490738944",
+    "status": "Not started"
+  },
+  {
+    "id": "4498424217",
+    "source": "LinkedIn",
+    "institution": "Aalto University",
+    "title": "Assistant/Associate Professor, Sustainable Industrial Production",
+    "country": "Finland",
+    "score": 17,
+    "deadline": "2026-12-07",
+    "link": "https://fi.linkedin.com/jobs/view/assistant-associate-professor-sustainable-industrial-production-at-aalto-university-4498424217",
     "status": "Not started"
   },
   {
@@ -2879,17 +3132,6 @@
     "score": 16,
     "deadline": "2026-12-01",
     "link": "https://econjobmarket.org/positions/12890",
-    "status": "Not started"
-  },
-  {
-    "id": "13085",
-    "source": "EJME",
-    "institution": "Bocconi University",
-    "title": "Post-Doc Researcher in Environmental & Behavioral Economics - Universit\u00e0 Bocconi",
-    "country": "Italy",
-    "score": 16,
-    "deadline": "2026-12-30",
-    "link": "https://econjobmarket.org/positions/13085",
     "status": "Not started"
   },
   {
@@ -4059,17 +4301,6 @@
     "status": "Not started"
   },
   {
-    "id": "4490368457",
-    "source": "LinkedIn",
-    "institution": "DTU - Technical University of Denmark",
-    "title": "DTU Tenure Track Assistant Professor in Microgrids and Converter-Based Grid-Edge Control - DTU Wind",
-    "country": "Denmark",
-    "score": 16,
-    "deadline": "2026-11-12",
-    "link": "https://dk.linkedin.com/jobs/view/dtu-tenure-track-assistant-professor-in-microgrids-and-converter-based-grid-edge-control-dtu-wind-at-dtu-technical-university-of-denmark-4490368457",
-    "status": "Not started"
-  },
-  {
     "id": "4490362736",
     "source": "LinkedIn",
     "institution": "DTU - Technical University of Denmark",
@@ -4235,17 +4466,6 @@
     "status": "Not started"
   },
   {
-    "id": "4494015521",
-    "source": "LinkedIn",
-    "institution": "University of Helsinki",
-    "title": "Postdoctoral Researcher on Health Inequalities",
-    "country": "Finland",
-    "score": 16,
-    "deadline": "2026-11-23",
-    "link": "https://fi.linkedin.com/jobs/view/postdoctoral-researcher-on-health-inequalities-at-university-of-helsinki-4494015521",
-    "status": "Not started"
-  },
-  {
     "id": "4494117588",
     "source": "LinkedIn",
     "institution": "Aalborg University",
@@ -4408,6 +4628,171 @@
     "score": 16,
     "deadline": "2026-11-30",
     "link": "https://uk.linkedin.com/jobs/view/stone-centre-assistant-professorial-research-fellow-at-the-london-school-of-economics-and-political-science-lse-4496338441",
+    "status": "Not started"
+  },
+  {
+    "id": "4496723613",
+    "source": "LinkedIn",
+    "institution": "University of Southampton - School of Physics & Astronomy",
+    "title": "Professor/Associate Professor in Economics",
+    "country": "United Kingdom",
+    "score": 16,
+    "deadline": "2026-12-01",
+    "link": "https://uk.linkedin.com/jobs/view/professor-associate-professor-in-economics-at-university-of-southampton-school-of-physics-astronomy-4496723613",
+    "status": "Not started"
+  },
+  {
+    "id": "4494328891",
+    "source": "LinkedIn",
+    "institution": "Chalmers University of Technology",
+    "title": "Postdoc in Diet, Metabolism and GLP-1 Receptor Agonist Interactions",
+    "country": "Sweden",
+    "score": 16,
+    "deadline": "2026-12-01",
+    "link": "https://se.linkedin.com/jobs/view/postdoc-in-diet-metabolism-and-glp-1-receptor-agonist-interactions-at-chalmers-university-of-technology-4494328891",
+    "status": "Not started"
+  },
+  {
+    "id": "4497627422",
+    "source": "LinkedIn",
+    "institution": "University of Eastern Finland",
+    "title": "Postdoctoral Researcher, Mathematical Modelling, Computational Neuroscience and Biomedical Imaging",
+    "country": "Finland",
+    "score": 16,
+    "deadline": "2026-12-02",
+    "link": "https://fi.linkedin.com/jobs/view/postdoctoral-researcher-mathematical-modelling-computational-neuroscience-and-biomedical-imaging-at-university-of-eastern-finland-4497627422",
+    "status": "Not started"
+  },
+  {
+    "id": "4496710439",
+    "source": "LinkedIn",
+    "institution": "DTU - Technical University of Denmark",
+    "title": "Postdoc in Integrated Health Impact Modelling of Sustainable Diets - DTU Food",
+    "country": "Denmark",
+    "score": 16,
+    "deadline": "2026-12-02",
+    "link": "https://dk.linkedin.com/jobs/view/postdoc-in-integrated-health-impact-modelling-of-sustainable-diets-dtu-food-at-dtu-technical-university-of-denmark-4496710439",
+    "status": "Not started"
+  },
+  {
+    "id": "4494015521",
+    "source": "LinkedIn",
+    "institution": "University of Helsinki",
+    "title": "Postdoctoral Researcher on Health Inequalities",
+    "country": "Finland",
+    "score": 16,
+    "deadline": "2026-12-03",
+    "link": "https://fi.linkedin.com/jobs/view/postdoctoral-researcher-on-health-inequalities-at-university-of-helsinki-4494015521",
+    "status": "Not started"
+  },
+  {
+    "id": "4498509830",
+    "source": "LinkedIn",
+    "institution": "Aalborg University",
+    "title": "Tenure Track Assistant Professor in Mathematical Statistics",
+    "country": "Denmark",
+    "score": 16,
+    "deadline": "2026-12-04",
+    "link": "https://dk.linkedin.com/jobs/view/tenure-track-assistant-professor-in-mathematical-statistics-at-aalborg-university-4498509830",
+    "status": "Not started"
+  },
+  {
+    "id": "4490368457",
+    "source": "LinkedIn",
+    "institution": "DTU - Technical University of Denmark",
+    "title": "DTU Tenure Track Assistant Professor in Microgrids and Converter-Based Grid-Edge Control - DTU Wind",
+    "country": "Denmark",
+    "score": 16,
+    "deadline": "2026-12-04",
+    "link": "https://dk.linkedin.com/jobs/view/dtu-tenure-track-assistant-professor-in-microgrids-and-converter-based-grid-edge-control-dtu-wind-at-dtu-technical-university-of-denmark-4490368457",
+    "status": "Not started"
+  },
+  {
+    "id": "4490358855",
+    "source": "LinkedIn",
+    "institution": "DTU - Technical University of Denmark",
+    "title": "DTU Tenure Track Assistant Professor in Advanced Power Converters and Control - DTU Wind",
+    "country": "Denmark",
+    "score": 16,
+    "deadline": "2026-12-04",
+    "link": "https://dk.linkedin.com/jobs/view/dtu-tenure-track-assistant-professor-in-advanced-power-converters-and-control-dtu-wind-at-dtu-technical-university-of-denmark-4490358855",
+    "status": "Not started"
+  },
+  {
+    "id": "4497511883",
+    "source": "LinkedIn",
+    "institution": "Norwegian University of Science and Technology (NTNU)",
+    "title": "Associate Professor/Assistant Professor in Civil/Structural Engineering",
+    "country": "Norway",
+    "score": 16,
+    "deadline": "2026-12-04",
+    "link": "https://no.linkedin.com/jobs/view/associate-professor-assistant-professor-in-civil-structural-engineering-at-norwegian-university-of-science-and-technology-ntnu-4497511883",
+    "status": "Not started"
+  },
+  {
+    "id": "4497528220",
+    "source": "LinkedIn",
+    "institution": "Norwegian University of Science and Technology (NTNU)",
+    "title": "Postdoctoral Fellowships in Mathematical Sciences",
+    "country": "Norway",
+    "score": 16,
+    "deadline": "2026-12-04",
+    "link": "https://no.linkedin.com/jobs/view/postdoctoral-fellowships-in-mathematical-sciences-at-norwegian-university-of-science-and-technology-ntnu-4497528220",
+    "status": "Not started"
+  },
+  {
+    "id": "4497521420",
+    "source": "LinkedIn",
+    "institution": "Norwegian University of Science and Technology (NTNU)",
+    "title": "Postdoctoral Fellow in Integrated Ocean-Coast-River & Pollution Transport Modeling",
+    "country": "Norway",
+    "score": 16,
+    "deadline": "2026-12-04",
+    "link": "https://no.linkedin.com/jobs/view/postdoctoral-fellow-in-integrated-ocean-coast-river-pollution-transport-modeling-at-norwegian-university-of-science-and-technology-ntnu-4497521420",
+    "status": "Not started"
+  },
+  {
+    "id": "4497518520",
+    "source": "LinkedIn",
+    "institution": "Norwegian University of Science and Technology (NTNU)",
+    "title": "Postdoctoral Fellow in CO\u2082 Capture Membranes",
+    "country": "Norway",
+    "score": 16,
+    "deadline": "2026-12-04",
+    "link": "https://no.linkedin.com/jobs/view/postdoctoral-fellow-in-co%E2%82%82-capture-membranes-at-norwegian-university-of-science-and-technology-ntnu-4497518520",
+    "status": "Not started"
+  },
+  {
+    "id": "4497525291",
+    "source": "LinkedIn",
+    "institution": "Norwegian University of Science and Technology (NTNU)",
+    "title": "Postdoctoral Fellow in Recognizing Content Generated with AI",
+    "country": "Norway",
+    "score": 16,
+    "deadline": "2026-12-04",
+    "link": "https://no.linkedin.com/jobs/view/postdoctoral-fellow-in-recognizing-content-generated-with-ai-at-norwegian-university-of-science-and-technology-ntnu-4497525291",
+    "status": "Not started"
+  },
+  {
+    "id": "4497508910",
+    "source": "LinkedIn",
+    "institution": "Norwegian University of Science and Technology (NTNU)",
+    "title": "Postdoctoral Fellow in Electrochemical Metal Recovery and Electrowinning",
+    "country": "Norway",
+    "score": 16,
+    "deadline": "2026-12-04",
+    "link": "https://no.linkedin.com/jobs/view/postdoctoral-fellow-in-electrochemical-metal-recovery-and-electrowinning-at-norwegian-university-of-science-and-technology-ntnu-4497508910",
+    "status": "Not started"
+  },
+  {
+    "id": "4495798801",
+    "source": "LinkedIn",
+    "institution": "The University of Edinburgh",
+    "title": "Postdoctoral Research Associate Global Socio-Economic Rights, Local Contexts: Work in East Africa and Western Europe, 1880 to the Present",
+    "country": "United Kingdom",
+    "score": 16,
+    "deadline": "2026-12-04",
+    "link": "https://uk.linkedin.com/jobs/view/postdoctoral-research-associate-global-socio-economic-rights-local-contexts-work-in-east-africa-and-western-europe-1880-to-the-present-at-the-university-of-edinburgh-4495798801",
     "status": "Not started"
   },
   {
@@ -5046,6 +5431,50 @@
     "score": 15,
     "deadline": "2026-11-24",
     "link": "https://fr.linkedin.com/jobs/view/junior-economist-at-oecd-ocde-4485750895",
+    "status": "Not started"
+  },
+  {
+    "id": "4497803620",
+    "source": "LinkedIn",
+    "institution": "The London School of Economics and Political Science (LSE)",
+    "title": "Assistant or Associate Professorial Research Fellow in Urban Data Science and Geospatial Analytics",
+    "country": "United Kingdom",
+    "score": 15,
+    "deadline": "2026-12-02",
+    "link": "https://uk.linkedin.com/jobs/view/assistant-or-associate-professorial-research-fellow-%E2%80%8Bin-urban-data-science-and-geospatial-analytics-at-the-london-school-of-economics-and-political-science-lse-4497803620",
+    "status": "Not started"
+  },
+  {
+    "id": "4482884824",
+    "source": "LinkedIn",
+    "institution": "NIOZ Royal Netherlands Institute for Sea Research",
+    "title": "Postdoc position: Understanding large scale spatiotemporal distributions of macrozoobenthos in the Dutch Wadden Sea",
+    "country": "Netherlands",
+    "score": 15,
+    "deadline": "2026-12-06",
+    "link": "https://nl.linkedin.com/jobs/view/postdoc-position-understanding-large-scale-spatiotemporal-distributions-of-macrozoobenthos-in-the-dutch-wadden-sea-at-nioz-royal-netherlands-institute-for-sea-research-4482884824",
+    "status": "Not started"
+  },
+  {
+    "id": "4499252002",
+    "source": "LinkedIn",
+    "institution": "Delft University of Technology",
+    "title": "Assistant Professor Energy Systems and Strategic Autonomy",
+    "country": "Netherlands",
+    "score": 15,
+    "deadline": "2026-12-07",
+    "link": "https://nl.linkedin.com/jobs/view/assistant-professor-energy-systems-and-strategic-autonomy-at-delft-university-of-technology-4499252002",
+    "status": "Not started"
+  },
+  {
+    "id": "4499230810",
+    "source": "LinkedIn",
+    "institution": "University of Hohenheim",
+    "title": "Postdoc in Modelling spatiotemporal dynamics of wildlife and livestock density, biomass and species richness in relation to their climatic, environmental and anthropogenic drivers (w/m/d)",
+    "country": "Germany",
+    "score": 15,
+    "deadline": "2026-12-07",
+    "link": "https://de.linkedin.com/jobs/view/postdoc-in-modelling-spatiotemporal-dynamics-of-wildlife-and-livestock-density-biomass-and-species-richness-in-relation-to-their-climatic-environmental-and-anthropogenic-drivers-w-m-d-at-university-of-hohenheim-4499230810",
     "status": "Not started"
   },
   {
@@ -7029,6 +7458,72 @@
     "status": "Not started"
   },
   {
+    "id": "4494854738",
+    "source": "LinkedIn",
+    "institution": "The University of Edinburgh",
+    "title": "Lecturer in Natural Language Processing",
+    "country": "United Kingdom",
+    "score": 14,
+    "deadline": "2026-12-01",
+    "link": "https://uk.linkedin.com/jobs/view/lecturer-in-natural-language-processing-at-the-university-of-edinburgh-4494854738",
+    "status": "Not started"
+  },
+  {
+    "id": "4497311383",
+    "source": "LinkedIn",
+    "institution": "University of Helsinki",
+    "title": "Postdoctoral Researcher in Winter Ecology of Arctic Lakes",
+    "country": "Finland",
+    "score": 14,
+    "deadline": "2026-12-03",
+    "link": "https://fi.linkedin.com/jobs/view/postdoctoral-researcher-in-winter-ecology-of-arctic-lakes-at-university-of-helsinki-4497311383",
+    "status": "Not started"
+  },
+  {
+    "id": "4498128446",
+    "source": "LinkedIn",
+    "institution": "Aalborg University",
+    "title": "Postdoc in Hydrodynamic Data Assimilation and AI",
+    "country": "Denmark",
+    "score": 14,
+    "deadline": "2026-12-03",
+    "link": "https://dk.linkedin.com/jobs/view/postdoc-in-hydrodynamic-data-assimilation-and-ai-at-aalborg-university-4498128446",
+    "status": "Not started"
+  },
+  {
+    "id": "4498588031",
+    "source": "LinkedIn",
+    "institution": "IT-Universitetet i K\u00f8benhavn",
+    "title": "Assistant Professor (tenure track) or Associate Professor in Theoretical Computer Science at The IT University of Copenhagen",
+    "country": "Denmark",
+    "score": 14,
+    "deadline": "2026-12-04",
+    "link": "https://dk.linkedin.com/jobs/view/assistant-professor-tenure-track-or-associate-professor-in-theoretical-computer-science-at-the-it-university-of-copenhagen-at-it-universitetet-i-k%C3%B8benhavn-4498588031",
+    "status": "Not started"
+  },
+  {
+    "id": "4499271858",
+    "source": "LinkedIn",
+    "institution": "Stockholm School of Economics",
+    "title": "Postdoc Position in Performance Measurement and Management Control in Small and Medium-Sized Enterprises",
+    "country": "Sweden",
+    "score": 14,
+    "deadline": "2026-12-07",
+    "link": "https://se.linkedin.com/jobs/view/postdoc-position-in-performance-measurement-and-management-control-in-small-and-medium-sized-enterprises-at-stockholm-school-of-economics-4499271858",
+    "status": "Not started"
+  },
+  {
+    "id": "4499241137",
+    "source": "LinkedIn",
+    "institution": "Aalborg University",
+    "title": "Postdoctoral researcher in Geoinformatics for social-ecological modelling and data analysis in relation to Digital Twin Oceans",
+    "country": "Denmark",
+    "score": 14,
+    "deadline": "2026-12-07",
+    "link": "https://dk.linkedin.com/jobs/view/postdoctoral-researcher-in-geoinformatics-for-social-ecological-modelling-and-data-analysis-in-relation-to-digital-twin-oceans-at-aalborg-university-4499241137",
+    "status": "Not started"
+  },
+  {
     "id": "12627",
     "source": "EJM",
     "institution": "Aix-Marseille Universit\u00e9",
@@ -7634,17 +8129,6 @@
     "status": "Not started"
   },
   {
-    "id": "4472954875",
-    "source": "LinkedIn",
-    "institution": "Bank of Canada",
-    "title": "PhD Researcher (2026-2027 PhD Job Market)",
-    "country": "Canada",
-    "score": 13,
-    "deadline": "2026-10-01",
-    "link": "https://ca.linkedin.com/jobs/view/phd-researcher-2026-2027-phd-job-market-at-bank-of-canada-4472954875",
-    "status": "Not started"
-  },
-  {
     "id": "4474530832",
     "source": "LinkedIn",
     "institution": "LEO Foundation Skin Immunology Research Center (SIC)",
@@ -8239,17 +8723,6 @@
     "status": "Not started"
   },
   {
-    "id": "4448477409",
-    "source": "LinkedIn",
-    "institution": "Aalto University",
-    "title": "Postdoctoral researcher in the field of superconducting quantum circuits",
-    "country": "Finland",
-    "score": 13,
-    "deadline": "2026-11-09",
-    "link": "https://fi.linkedin.com/jobs/view/postdoctoral-researcher-in-the-field-of-superconducting-quantum-circuits-at-aalto-university-4448477409",
-    "status": "Not started"
-  },
-  {
     "id": "4473207920",
     "source": "LinkedIn",
     "institution": "Tampere University",
@@ -8269,17 +8742,6 @@
     "score": 13,
     "deadline": "2026-11-11",
     "link": "https://de.linkedin.com/jobs/view/professor-for-digital-finance-and-algorithmic-strategy-m-f-d-at-gisma-university-of-applied-sciences-4489934248",
-    "status": "Not started"
-  },
-  {
-    "id": "4490300888",
-    "source": "LinkedIn",
-    "institution": "LUT University",
-    "title": "Professor in Sustainability of technical raw material utilisation",
-    "country": "Finland",
-    "score": 13,
-    "deadline": "2026-11-12",
-    "link": "https://fi.linkedin.com/jobs/view/professor-in-sustainability-of-technical-raw-material-utilisation-at-lut-university-4490300888",
     "status": "Not started"
   },
   {
@@ -8459,6 +8921,116 @@
     "status": "Not started"
   },
   {
+    "id": "4497233742",
+    "source": "LinkedIn",
+    "institution": "Arden University",
+    "title": "Associate Lecturer - Hospitality and Tourism Management - Manchester",
+    "country": "United Kingdom",
+    "score": 13,
+    "deadline": "2026-12-01",
+    "link": "https://uk.linkedin.com/jobs/view/associate-lecturer-hospitality-and-tourism-management-manchester-at-arden-university-4497233742",
+    "status": "Not started"
+  },
+  {
+    "id": "4472954875",
+    "source": "LinkedIn",
+    "institution": "Bank of Canada",
+    "title": "PhD Researcher (2026-2027 PhD Job Market)",
+    "country": "Canada",
+    "score": 13,
+    "deadline": "2026-12-01",
+    "link": "https://ca.linkedin.com/jobs/view/phd-researcher-2026-2027-phd-job-market-at-bank-of-canada-4472954875",
+    "status": "Not started"
+  },
+  {
+    "id": "4495167420",
+    "source": "LinkedIn",
+    "institution": "The American College of Greece",
+    "title": "Assistant/Associate Professor in Marketing",
+    "country": "Greece",
+    "score": 13,
+    "deadline": "2026-12-02",
+    "link": "https://gr.linkedin.com/jobs/view/assistant-associate-professor-in-marketing-at-the-american-college-of-greece-4495167420",
+    "status": "Not started"
+  },
+  {
+    "id": "4496781680",
+    "source": "LinkedIn",
+    "institution": "University of Calgary",
+    "title": "Assistant or Associate Professor of Planning",
+    "country": "Canada",
+    "score": 13,
+    "deadline": "2026-12-02",
+    "link": "https://ca.linkedin.com/jobs/view/assistant-or-associate-professor-of-planning-at-university-of-calgary-4496781680",
+    "status": "Not started"
+  },
+  {
+    "id": "4492161998",
+    "source": "LinkedIn",
+    "institution": "BC Cancer",
+    "title": "Senior Health Economist, Research",
+    "country": "Canada",
+    "score": 13,
+    "deadline": "2026-12-02",
+    "link": "https://ca.linkedin.com/jobs/view/senior-health-economist-research-at-bc-cancer-4492161998",
+    "status": "Not started"
+  },
+  {
+    "id": "4490300888",
+    "source": "LinkedIn",
+    "institution": "LUT University",
+    "title": "Professor in Sustainability of technical raw material utilisation",
+    "country": "Finland",
+    "score": 13,
+    "deadline": "2026-12-03",
+    "link": "https://fi.linkedin.com/jobs/view/professor-in-sustainability-of-technical-raw-material-utilisation-at-lut-university-4490300888",
+    "status": "Not started"
+  },
+  {
+    "id": "4497329127",
+    "source": "LinkedIn",
+    "institution": "Brunel University of London",
+    "title": "Lecturer/Senior Lecturer (Teaching and Research or Education) in Mathematics",
+    "country": "United Kingdom",
+    "score": 13,
+    "deadline": "2026-12-03",
+    "link": "https://uk.linkedin.com/jobs/view/lecturer-senior-lecturer-teaching-and-research-or-education-in-mathematics-at-brunel-university-of-london-4497329127",
+    "status": "Not started"
+  },
+  {
+    "id": "4497306940",
+    "source": "LinkedIn",
+    "institution": "Aalto University",
+    "title": "Postdoctoral Researcher, Data-driven protein design and analysis",
+    "country": "Finland",
+    "score": 13,
+    "deadline": "2026-12-03",
+    "link": "https://fi.linkedin.com/jobs/view/postdoctoral-researcher-data-driven-protein-design-and-analysis-at-aalto-university-4497306940",
+    "status": "Not started"
+  },
+  {
+    "id": "4471168870",
+    "source": "LinkedIn",
+    "institution": "University of Saskatchewan",
+    "title": "Tenure-Track Faculty Member, Beef Research & Extension",
+    "country": "Canada",
+    "score": 13,
+    "deadline": "2026-12-04",
+    "link": "https://ca.linkedin.com/jobs/view/tenure-track-faculty-member-beef-research-extension-at-university-of-saskatchewan-4471168870",
+    "status": "Not started"
+  },
+  {
+    "id": "4448477409",
+    "source": "LinkedIn",
+    "institution": "Aalto University",
+    "title": "Postdoctoral researcher in the field of superconducting quantum circuits",
+    "country": "Finland",
+    "score": 13,
+    "deadline": "2026-12-07",
+    "link": "https://fi.linkedin.com/jobs/view/postdoctoral-researcher-in-the-field-of-superconducting-quantum-circuits-at-aalto-university-4448477409",
+    "status": "Not started"
+  },
+  {
     "id": "12631",
     "source": "EJME",
     "institution": "Bank of Finland",
@@ -8621,6 +9193,17 @@
     "score": 12,
     "deadline": "2026-12-07",
     "link": "https://econjobmarket.org/positions/13080",
+    "status": "Not started"
+  },
+  {
+    "id": "13085",
+    "source": "EJM + EJME",
+    "institution": "Bocconi University",
+    "title": "Post-Doc Researcher in Environmental & Behavioral Economics - Universit\u00e0 Bocconi",
+    "country": "Italy",
+    "score": 12,
+    "deadline": "2026-12-30",
+    "link": "https://econjobmarket.org/positions/13085",
     "status": "Not started"
   },
   {
@@ -9919,6 +10502,61 @@
     "score": 12,
     "deadline": "2026-11-30",
     "link": "https://se.linkedin.com/jobs/view/phd-research-fellow-in-cybersecurity-management-at-uia-colab-4494577188",
+    "status": "Not started"
+  },
+  {
+    "id": "4497296189",
+    "source": "LinkedIn",
+    "institution": "University of Graz",
+    "title": "Postdoctoral Position in the field of Migration, Intersectionality, and Racism in Connection with Adult Education",
+    "country": "Austria",
+    "score": 12,
+    "deadline": "2026-12-02",
+    "link": "https://at.linkedin.com/jobs/view/postdoctoral-position-in-the-field-of-migration-intersectionality-and-racism-in-connection-with-adult-education-at-university-of-graz-4497296189",
+    "status": "Not started"
+  },
+  {
+    "id": "4490381939",
+    "source": "LinkedIn",
+    "institution": "University of Amsterdam",
+    "title": "Postdoctoral Researcher in Cosmic Ray and Neutrino Astrophysics (GRAPPA, UvA)",
+    "country": "Netherlands",
+    "score": 12,
+    "deadline": "2026-12-03",
+    "link": "https://nl.linkedin.com/jobs/view/postdoctoral-researcher-in-cosmic-ray-and-neutrino-astrophysics-grappa-uva-at-university-of-amsterdam-4490381939",
+    "status": "Not started"
+  },
+  {
+    "id": "4497551419",
+    "source": "LinkedIn",
+    "institution": "Swiss Re",
+    "title": "Junior Economist - Temporary Role, Swiss Re Institute",
+    "country": "Switzerland",
+    "score": 12,
+    "deadline": "2026-12-04",
+    "link": "https://ch.linkedin.com/jobs/view/junior-economist-temporary-role-swiss-re-institute-at-swiss-re-4497551419",
+    "status": "Not started"
+  },
+  {
+    "id": "4497796716",
+    "source": "LinkedIn",
+    "institution": "IFAE",
+    "title": "2 Postdoctoral Junior Researcher Position In Theory Group At Ifae",
+    "country": "Spain",
+    "score": 12,
+    "deadline": "2026-12-06",
+    "link": "https://es.linkedin.com/jobs/view/2-postdoctoral-junior-researcher-position-in-theory-group-at-ifae-at-ifae-4497796716",
+    "status": "Not started"
+  },
+  {
+    "id": "4499253676",
+    "source": "LinkedIn",
+    "institution": "Aalborg University",
+    "title": "Assistant professor in Artificial Intelligence, Mathematical Modelling and Optimization",
+    "country": "Denmark",
+    "score": 12,
+    "deadline": "2026-12-07",
+    "link": "https://dk.linkedin.com/jobs/view/assistant-professor-in-artificial-intelligence-mathematical-modelling-and-optimization-at-aalborg-university-4499253676",
     "status": "Not started"
   },
   {
@@ -11990,17 +12628,6 @@
     "status": "Not started"
   },
   {
-    "id": "4481277939",
-    "source": "LinkedIn",
-    "institution": "University of Alberta",
-    "title": "Tenure-Track Assistant Professor - Analysis",
-    "country": "Canada",
-    "score": 11,
-    "deadline": "2026-11-10",
-    "link": "https://ca.linkedin.com/jobs/view/tenure-track-assistant-professor-analysis-at-university-of-alberta-4481277939",
-    "status": "Not started"
-  },
-  {
     "id": "4481718907",
     "source": "LinkedIn",
     "institution": "University of Alberta",
@@ -12042,17 +12669,6 @@
     "score": 11,
     "deadline": "2026-11-11",
     "link": "https://ca.linkedin.com/jobs/view/assistant-professor-environmental-physiology-50481-at-the-university-of-toronto-engineering-society-4488678511",
-    "status": "Not started"
-  },
-  {
-    "id": "4488543056",
-    "source": "LinkedIn",
-    "institution": "RMIT University",
-    "title": "Research Fellow Inclusive Cities and Communities (FLEXIBUILD)",
-    "country": "Spain",
-    "score": 11,
-    "deadline": "2026-11-12",
-    "link": "https://es.linkedin.com/jobs/view/research-fellow-inclusive-cities-and-communities-flexibuild-at-rmit-university-4488543056",
     "status": "Not started"
   },
   {
@@ -12141,17 +12757,6 @@
     "score": 11,
     "deadline": "2026-11-12",
     "link": "https://ca.linkedin.com/jobs/view/sessional-lecturer-busi-3810u-international-management-winter-2027-at-ontario-tech-university-4487496648",
-    "status": "Not started"
-  },
-  {
-    "id": "4481150974",
-    "source": "LinkedIn",
-    "institution": "Aalto University",
-    "title": "Postdoctoral researcher in Cloud and Network Computing",
-    "country": "Finland",
-    "score": 11,
-    "deadline": "2026-11-12",
-    "link": "https://fi.linkedin.com/jobs/view/postdoctoral-researcher-in-cloud-and-network-computing-at-aalto-university-4481150974",
     "status": "Not started"
   },
   {
@@ -12705,6 +13310,17 @@
     "status": "Not started"
   },
   {
+    "id": "4496543441",
+    "source": "LinkedIn",
+    "institution": "Universit\u00e4t Passau",
+    "title": "Doctoral Researcher (Ph.D. Candidate) in the area of digital platform ecosystems at the Chair of Internet and Telecommunications Business",
+    "country": "Germany",
+    "score": 11,
+    "deadline": "2026-11-30",
+    "link": "https://de.linkedin.com/jobs/view/doctoral-researcher-ph-d-candidate-in-the-area-of-digital-platform-ecosystems-at-the-chair-of-internet-and-telecommunications-business-at-universit%C3%A4t-passau-4496543441",
+    "status": "Not started"
+  },
+  {
     "id": "4496316667",
     "source": "LinkedIn",
     "institution": "Heriot-Watt University",
@@ -12771,17 +13387,6 @@
     "status": "Not started"
   },
   {
-    "id": "4491701746",
-    "source": "LinkedIn",
-    "institution": "Vrije Universiteit Amsterdam (VU Amsterdam)",
-    "title": "Postdoc-positie: Restauratief reageren",
-    "country": "Netherlands",
-    "score": 11,
-    "deadline": "2026-11-30",
-    "link": "https://nl.linkedin.com/jobs/view/postdoc-positie-restauratief-reageren-at-vrije-universiteit-amsterdam-vu-amsterdam-4491701746",
-    "status": "Not started"
-  },
-  {
     "id": "4496352720",
     "source": "LinkedIn",
     "institution": "Universit\u00e9 libre de Bruxelles",
@@ -12790,6 +13395,171 @@
     "score": 11,
     "deadline": "2026-11-30",
     "link": "https://be.linkedin.com/jobs/view/phd-and-postdoc-positions-on-bioinformatics-for-epigenomics-bruxelles-octobre-2026-at-universit%C3%A9-libre-de-bruxelles-4496352720",
+    "status": "Not started"
+  },
+  {
+    "id": "4494885143",
+    "source": "LinkedIn",
+    "institution": "SITA",
+    "title": "Senior Data Scientist",
+    "country": "Spain",
+    "score": 11,
+    "deadline": "2026-12-01",
+    "link": "https://es.linkedin.com/jobs/view/senior-data-scientist-at-sita-4494885143",
+    "status": "Not started"
+  },
+  {
+    "id": "4493067130",
+    "source": "LinkedIn",
+    "institution": "Birmingham City University",
+    "title": "Assistant Lecturer in Paramedic Science",
+    "country": "United Kingdom",
+    "score": 11,
+    "deadline": "2026-12-01",
+    "link": "https://uk.linkedin.com/jobs/view/assistant-lecturer-in-paramedic-science-at-birmingham-city-university-4493067130",
+    "status": "Not started"
+  },
+  {
+    "id": "4481277939",
+    "source": "LinkedIn",
+    "institution": "University of Alberta",
+    "title": "Tenure-Track Assistant Professor - Analysis",
+    "country": "Canada",
+    "score": 11,
+    "deadline": "2026-12-01",
+    "link": "https://ca.linkedin.com/jobs/view/tenure-track-assistant-professor-analysis-at-university-of-alberta-4481277939",
+    "status": "Not started"
+  },
+  {
+    "id": "4488635398",
+    "source": "LinkedIn",
+    "institution": "The College of St. Scholastica",
+    "title": "Assistant/Associate Professor Accounting",
+    "country": "Canada",
+    "score": 11,
+    "deadline": "2026-12-01",
+    "link": "https://ca.linkedin.com/jobs/view/assistant-associate-professor-accounting-at-the-college-of-st-scholastica-4488635398",
+    "status": "Not started"
+  },
+  {
+    "id": "4474962450",
+    "source": "LinkedIn",
+    "institution": "Institut du Cerveau \u2013 Paris Brain Institute",
+    "title": "Post-Doctorant \u2013 Candidatures spontan\u00e9es  (H/F)",
+    "country": "France",
+    "score": 11,
+    "deadline": "2026-12-01",
+    "link": "https://fr.linkedin.com/jobs/view/post-doctorant-%E2%80%93-candidatures-spontan%C3%A9es-h-f-at-institut-du-cerveau-%E2%80%93-paris-brain-institute-4474962450",
+    "status": "Not started"
+  },
+  {
+    "id": "4497660258",
+    "source": "LinkedIn",
+    "institution": "University of Oulu",
+    "title": "Doctoral Researcher in Cascading Climate Risks in Arctic and Pan-Arctic: Cross-Sectoral Impacts, Interdependencies and Adaptation Pathways",
+    "country": "Finland",
+    "score": 11,
+    "deadline": "2026-12-02",
+    "link": "https://fi.linkedin.com/jobs/view/doctoral-researcher-in-cascading-climate-risks-in-arctic-and-pan-arctic-cross-sectoral-impacts-interdependencies-and-adaptation-pathways-at-university-of-oulu-4497660258",
+    "status": "Not started"
+  },
+  {
+    "id": "4497817096",
+    "source": "LinkedIn",
+    "institution": "London College of Contemporary Arts (LCCA)",
+    "title": "Hourly Paid Lecturer - Foundation Degree in Business Management & Hospitality",
+    "country": "United Kingdom",
+    "score": 11,
+    "deadline": "2026-12-02",
+    "link": "https://uk.linkedin.com/jobs/view/hourly-paid-lecturer-foundation-degree-in-business-management-hospitality-at-london-college-of-contemporary-arts-lcca-4497817096",
+    "status": "Not started"
+  },
+  {
+    "id": "4495437267",
+    "source": "LinkedIn",
+    "institution": "Ontario Tech University",
+    "title": "Sessional Lecturer - MOCR 5006G Funding and deal Making - Winter 2027",
+    "country": "Canada",
+    "score": 11,
+    "deadline": "2026-12-02",
+    "link": "https://ca.linkedin.com/jobs/view/sessional-lecturer-mocr-5006g-funding-and-deal-making-winter-2027-at-ontario-tech-university-4495437267",
+    "status": "Not started"
+  },
+  {
+    "id": "4498228317",
+    "source": "LinkedIn",
+    "institution": "University of Surrey",
+    "title": "Lecturer/Senior Lecturer in Aviation Management/Analytics",
+    "country": "United Kingdom",
+    "score": 11,
+    "deadline": "2026-12-03",
+    "link": "https://uk.linkedin.com/jobs/view/lecturer-senior-lecturer-in-aviation-management-analytics-at-university-of-surrey-4498228317",
+    "status": "Not started"
+  },
+  {
+    "id": "4498134727",
+    "source": "LinkedIn",
+    "institution": "Radboud University",
+    "title": "Postdoc onderzoeker \u2018Moedig leiderschap als onderhandelingsproces\u2019",
+    "country": "Netherlands",
+    "score": 11,
+    "deadline": "2026-12-03",
+    "link": "https://nl.linkedin.com/jobs/view/postdoc-onderzoeker-%E2%80%98moedig-leiderschap-als-onderhandelingsproces%E2%80%99-at-radboud-university-4498134727",
+    "status": "Not started"
+  },
+  {
+    "id": "4481150974",
+    "source": "LinkedIn",
+    "institution": "Aalto University",
+    "title": "Postdoctoral researcher in Cloud and Network Computing",
+    "country": "Finland",
+    "score": 11,
+    "deadline": "2026-12-03",
+    "link": "https://fi.linkedin.com/jobs/view/postdoctoral-researcher-in-cloud-and-network-computing-at-aalto-university-4481150974",
+    "status": "Not started"
+  },
+  {
+    "id": "4488543056",
+    "source": "LinkedIn",
+    "institution": "RMIT University",
+    "title": "Research Fellow Inclusive Cities and Communities (FLEXIBUILD)",
+    "country": "Spain",
+    "score": 11,
+    "deadline": "2026-12-03",
+    "link": "https://es.linkedin.com/jobs/view/research-fellow-inclusive-cities-and-communities-flexibuild-at-rmit-university-4488543056",
+    "status": "Not started"
+  },
+  {
+    "id": "4491701746",
+    "source": "LinkedIn",
+    "institution": "Vrije Universiteit Amsterdam (VU Amsterdam)",
+    "title": "Postdoc-positie: Restauratief reageren",
+    "country": "Netherlands",
+    "score": 11,
+    "deadline": "2026-12-07",
+    "link": "https://nl.linkedin.com/jobs/view/postdoc-positie-restauratief-reageren-at-vrije-universiteit-amsterdam-vu-amsterdam-4491701746",
+    "status": "Not started"
+  },
+  {
+    "id": "4498405848",
+    "source": "LinkedIn",
+    "institution": "The University of Law",
+    "title": "Lecturer/Senior Lecturer - Business School",
+    "country": "United Kingdom",
+    "score": 11,
+    "deadline": "2026-12-07",
+    "link": "https://uk.linkedin.com/jobs/view/lecturer-senior-lecturer-business-school-at-the-university-of-law-4498405848",
+    "status": "Not started"
+  },
+  {
+    "id": "4496479901",
+    "source": "LinkedIn",
+    "institution": "Hull College",
+    "title": "NEETs Lecturer",
+    "country": "United Kingdom",
+    "score": 11,
+    "deadline": "2026-12-07",
+    "link": "https://uk.linkedin.com/jobs/view/neets-lecturer-at-hull-college-4496479901",
     "status": "Not started"
   },
   {
@@ -12911,6 +13681,17 @@
     "score": 10,
     "deadline": "2027-01-01",
     "link": "https://econjobmarket.org/positions/12948",
+    "status": "Not started"
+  },
+  {
+    "id": "13095",
+    "source": "EJM",
+    "institution": "University of Konstanz",
+    "title": "Postdoctoral Researcher in Applied Microeconomics (m/f/d)",
+    "country": "Germany",
+    "score": 10,
+    "deadline": "2027-01-15",
+    "link": "https://econjobmarket.org/positions/13095",
     "status": "Not started"
   },
   {
@@ -14289,17 +15070,6 @@
     "status": "Not started"
   },
   {
-    "id": "4466053649",
-    "source": "LinkedIn",
-    "institution": "The Hospital for Sick Children",
-    "title": "Post-Doctoral Clinical Research Fellow, Division of Endocrinology",
-    "country": "Canada",
-    "score": 10,
-    "deadline": "2026-11-14",
-    "link": "https://ca.linkedin.com/jobs/view/post-doctoral-clinical-research-fellow-division-of-endocrinology-at-the-hospital-for-sick-children-4466053649",
-    "status": "Not started"
-  },
-  {
     "id": "4489725039",
     "source": "LinkedIn",
     "institution": "Arrivo Education Private Limited",
@@ -14594,6 +15364,61 @@
     "score": 10,
     "deadline": "2026-11-30",
     "link": "https://in.linkedin.com/jobs/view/assistant-professor-ma-in-english-literature-at-six-phrase-veranda-4495920960",
+    "status": "Not started"
+  },
+  {
+    "id": "4498539017",
+    "source": "LinkedIn",
+    "institution": "QA Higher Education",
+    "title": "Lecturer - Health and Social Care (Dissertation Supervision) \u2013 Zero Hours",
+    "country": "United Kingdom",
+    "score": 10,
+    "deadline": "2026-12-04",
+    "link": "https://uk.linkedin.com/jobs/view/lecturer-health-and-social-care-dissertation-supervision-%E2%80%93-zero-hours-at-qa-higher-education-4498539017",
+    "status": "Not started"
+  },
+  {
+    "id": "4498528273",
+    "source": "LinkedIn",
+    "institution": "QA Higher Education",
+    "title": "Lecturer in Health & Social Care (Dissertation Supervision) \u2013 Zero Hours",
+    "country": "United Kingdom",
+    "score": 10,
+    "deadline": "2026-12-04",
+    "link": "https://uk.linkedin.com/jobs/view/lecturer-in-health-social-care-dissertation-supervision-%E2%80%93-zero-hours-at-qa-higher-education-4498528273",
+    "status": "Not started"
+  },
+  {
+    "id": "4498515969",
+    "source": "LinkedIn",
+    "institution": "QA Higher Education",
+    "title": "Lecturer - Health and Social Care (Dissertation Supervision) \u2013 Zero Hours",
+    "country": "United Kingdom",
+    "score": 10,
+    "deadline": "2026-12-04",
+    "link": "https://uk.linkedin.com/jobs/view/lecturer-health-and-social-care-dissertation-supervision-%E2%80%93-zero-hours-at-qa-higher-education-4498515969",
+    "status": "Not started"
+  },
+  {
+    "id": "4466053649",
+    "source": "LinkedIn",
+    "institution": "The Hospital for Sick Children",
+    "title": "Post-Doctoral Clinical Research Fellow, Division of Endocrinology",
+    "country": "Canada",
+    "score": 10,
+    "deadline": "2026-12-06",
+    "link": "https://ca.linkedin.com/jobs/view/post-doctoral-clinical-research-fellow-division-of-endocrinology-at-the-hospital-for-sick-children-4466053649",
+    "status": "Not started"
+  },
+  {
+    "id": "4498496891",
+    "source": "LinkedIn",
+    "institution": "IFAE",
+    "title": "Erc Funded Postdoctoral Positions In Theoretical Particle Physics, Theoretical Cosmology/Gravitation",
+    "country": "Spain",
+    "score": 10,
+    "deadline": "2026-12-07",
+    "link": "https://es.linkedin.com/jobs/view/erc-funded-postdoctoral-positions-in-theoretical-particle-physics-theoretical-cosmology-gravitation-at-ifae-4498496891",
     "status": "Not started"
   },
   {
@@ -16775,17 +17600,6 @@
     "status": "Not started"
   },
   {
-    "id": "4474721628",
-    "source": "LinkedIn",
-    "institution": "Back Market",
-    "title": "Senior Data Scientist ( Economist) - Supply",
-    "country": "France",
-    "score": 9,
-    "deadline": "2026-11-14",
-    "link": "https://fr.linkedin.com/jobs/view/senior-data-scientist-economist-supply-at-back-market-4474721628",
-    "status": "Not started"
-  },
-  {
     "id": "4484323077",
     "source": "LinkedIn",
     "institution": "Chitkara University",
@@ -16794,17 +17608,6 @@
     "score": 9,
     "deadline": "2026-11-14",
     "link": "https://in.linkedin.com/jobs/view/assistant-professor-at-chitkara-university-4484323077",
-    "status": "Not started"
-  },
-  {
-    "id": "4474721626",
-    "source": "LinkedIn",
-    "institution": "Back Market",
-    "title": "Senior Data Scientist ( Economist) - Supply",
-    "country": "France",
-    "score": 9,
-    "deadline": "2026-11-15",
-    "link": "https://fr.linkedin.com/jobs/view/senior-data-scientist-economist-supply-at-back-market-4474721626",
     "status": "Not started"
   },
   {
@@ -16951,17 +17754,6 @@
     "status": "Not started"
   },
   {
-    "id": "4477578919",
-    "source": "LinkedIn",
-    "institution": "Aalto University",
-    "title": "Doctoral researcher in Adaptive Grid-Interactive Edge Datacenter Fleets (MSCA Doctoral Network)",
-    "country": "Finland",
-    "score": 9,
-    "deadline": "2026-11-22",
-    "link": "https://fi.linkedin.com/jobs/view/doctoral-researcher-in-adaptive-grid-interactive-edge-datacenter-fleets-msca-doctoral-network-at-aalto-university-4477578919",
-    "status": "Not started"
-  },
-  {
     "id": "4486196657",
     "source": "LinkedIn",
     "institution": "Delft University of Technology",
@@ -17105,6 +17897,17 @@
     "status": "Not started"
   },
   {
+    "id": "4477578919",
+    "source": "LinkedIn",
+    "institution": "Aalto University",
+    "title": "Doctoral researcher in Adaptive Grid-Interactive Edge Datacenter Fleets (MSCA Doctoral Network)",
+    "country": "Finland",
+    "score": 9,
+    "deadline": "2026-11-30",
+    "link": "https://fi.linkedin.com/jobs/view/doctoral-researcher-in-adaptive-grid-interactive-edge-datacenter-fleets-msca-doctoral-network-at-aalto-university-4477578919",
+    "status": "Not started"
+  },
+  {
     "id": "4496366648",
     "source": "LinkedIn",
     "institution": "Delft University of Technology",
@@ -17135,6 +17938,259 @@
     "score": 9,
     "deadline": "2026-11-30",
     "link": "https://de.linkedin.com/jobs/view/wissenschaftliche-n-mitarbeiter-in-postdoc-w-m-d-im-bereich-data-science-at-fernuniversit%C3%A4t-in-hagen-4495809594",
+    "status": "Not started"
+  },
+  {
+    "id": "4497008363",
+    "source": "LinkedIn",
+    "institution": "Vrije Universiteit Amsterdam (VU Amsterdam)",
+    "title": "Postdoc Digitale technologie en academische geletterdheid",
+    "country": "Netherlands",
+    "score": 9,
+    "deadline": "2026-12-01",
+    "link": "https://nl.linkedin.com/jobs/view/postdoc-digitale-technologie-en-academische-geletterdheid-at-vrije-universiteit-amsterdam-vu-amsterdam-4497008363",
+    "status": "Not started"
+  },
+  {
+    "id": "4497238553",
+    "source": "LinkedIn",
+    "institution": "Arden University",
+    "title": "Associate Lecturer - Hospitality and Tourism Management - Nottingham",
+    "country": "United Kingdom",
+    "score": 9,
+    "deadline": "2026-12-01",
+    "link": "https://uk.linkedin.com/jobs/view/associate-lecturer-hospitality-and-tourism-management-nottingham-at-arden-university-4497238553",
+    "status": "Not started"
+  },
+  {
+    "id": "4496276267",
+    "source": "LinkedIn",
+    "institution": "ZHAW Zurich University of Applied Sciences",
+    "title": "Professor:in f\u00fcr Financial Management 80\u2013100 %",
+    "country": "Switzerland",
+    "score": 9,
+    "deadline": "2026-12-01",
+    "link": "https://ch.linkedin.com/jobs/view/professor-in-f%C3%BCr-financial-management-80%E2%80%93100-%25-at-zhaw-zurich-university-of-applied-sciences-4496276267",
+    "status": "Not started"
+  },
+  {
+    "id": "4494884122",
+    "source": "LinkedIn",
+    "institution": "Max Planck Society",
+    "title": "Postdoctoral Position (m/f/d) | Greenhouse gas fluxes of the Amazon\u2013Cerrado transition from atmospheric and ecosystem observations",
+    "country": "Germany",
+    "score": 9,
+    "deadline": "2026-12-01",
+    "link": "https://de.linkedin.com/jobs/view/postdoctoral-position-m-f-d-greenhouse-gas-fluxes-of-the-amazon%E2%80%93cerrado-transition-from-atmospheric-and-ecosystem-observations-at-max-planck-society-4494884122",
+    "status": "Not started"
+  },
+  {
+    "id": "4497615548",
+    "source": "LinkedIn",
+    "institution": "Lakehead University",
+    "title": "assistant professor - university",
+    "country": "Canada",
+    "score": 9,
+    "deadline": "2026-12-02",
+    "link": "https://ca.linkedin.com/jobs/view/assistant-professor-university-at-lakehead-university-4497615548",
+    "status": "Not started"
+  },
+  {
+    "id": "4497625955",
+    "source": "LinkedIn",
+    "institution": "IT-Universitetet i K\u00f8benhavn",
+    "title": "Postdoctoral Researcher in Explainable and Human-Centered Computer Vision at IT University of Copenhagen",
+    "country": "Denmark",
+    "score": 9,
+    "deadline": "2026-12-02",
+    "link": "https://dk.linkedin.com/jobs/view/postdoctoral-researcher-in-explainable-and-human-centered-computer-vision-at-it-university-of-copenhagen-at-it-universitetet-i-k%C3%B8benhavn-4497625955",
+    "status": "Not started"
+  },
+  {
+    "id": "4495408973",
+    "source": "LinkedIn",
+    "institution": "The University of Edinburgh",
+    "title": "Postdoctoral Research Associate",
+    "country": "United Kingdom",
+    "score": 9,
+    "deadline": "2026-12-02",
+    "link": "https://uk.linkedin.com/jobs/view/postdoctoral-research-associate-at-the-university-of-edinburgh-4495408973",
+    "status": "Not started"
+  },
+  {
+    "id": "4498211651",
+    "source": "LinkedIn",
+    "institution": "European Geosciences Union (EGU)",
+    "title": "Assistant Professor in Air Pollution Modeling",
+    "country": "Denmark",
+    "score": 9,
+    "deadline": "2026-12-03",
+    "link": "https://dk.linkedin.com/jobs/view/assistant-professor-in-air-pollution-modeling-at-european-geosciences-union-egu-4498211651",
+    "status": "Not started"
+  },
+  {
+    "id": "4498149645",
+    "source": "LinkedIn",
+    "institution": "University of Amsterdam",
+    "title": "Assistant Professor in Political Theory",
+    "country": "Netherlands",
+    "score": 9,
+    "deadline": "2026-12-03",
+    "link": "https://nl.linkedin.com/jobs/view/assistant-professor-in-political-theory-at-university-of-amsterdam-4498149645",
+    "status": "Not started"
+  },
+  {
+    "id": "4497668823",
+    "source": "LinkedIn",
+    "institution": "DTU - Technical University of Denmark",
+    "title": "Postdoc in Spatiotemporal Modelling of Extreme Rainfall - DTU Compute",
+    "country": "Denmark",
+    "score": 9,
+    "deadline": "2026-12-03",
+    "link": "https://dk.linkedin.com/jobs/view/postdoc-in-spatiotemporal-modelling-of-extreme-rainfall-dtu-compute-at-dtu-technical-university-of-denmark-4497668823",
+    "status": "Not started"
+  },
+  {
+    "id": "4498547370",
+    "source": "LinkedIn",
+    "institution": "KEDGE Business School",
+    "title": "Assistant/Associate professor in Finance (balanced profile teaching/research)",
+    "country": "France",
+    "score": 9,
+    "deadline": "2026-12-04",
+    "link": "https://fr.linkedin.com/jobs/view/assistant-associate-professor-in-finance-balanced-profile-teaching-research-at-kedge-business-school-4498547370",
+    "status": "Not started"
+  },
+  {
+    "id": "4498524776",
+    "source": "LinkedIn",
+    "institution": "KEDGE Business School",
+    "title": "Assistant/Associate professor in Finance (balanced profile teaching/research)",
+    "country": "France",
+    "score": 9,
+    "deadline": "2026-12-04",
+    "link": "https://fr.linkedin.com/jobs/view/assistant-associate-professor-in-finance-balanced-profile-teaching-research-at-kedge-business-school-4498524776",
+    "status": "Not started"
+  },
+  {
+    "id": "4497543615",
+    "source": "LinkedIn",
+    "institution": "Aalto University",
+    "title": "Professor, Energy strategy",
+    "country": "Finland",
+    "score": 9,
+    "deadline": "2026-12-04",
+    "link": "https://fi.linkedin.com/jobs/view/professor-energy-strategy-at-aalto-university-4497543615",
+    "status": "Not started"
+  },
+  {
+    "id": "4495796369",
+    "source": "LinkedIn",
+    "institution": "National Bank of Canada",
+    "title": "Senior Data Scientist",
+    "country": "Canada",
+    "score": 9,
+    "deadline": "2026-12-04",
+    "link": "https://ca.linkedin.com/jobs/view/senior-data-scientist-at-national-bank-of-canada-4495796369",
+    "status": "Not started"
+  },
+  {
+    "id": "4496134152",
+    "source": "LinkedIn",
+    "institution": "Centre for Genomic Regulation (CRG)",
+    "title": "INDEPENDENT RESEARCH FELLOW  AT THE BARCELONA COLLABORATORIUM FOR MODELLING AND PREDICTIVE BIOLOGY",
+    "country": "Spain",
+    "score": 9,
+    "deadline": "2026-12-04",
+    "link": "https://es.linkedin.com/jobs/view/independent-research-fellow-at-the-barcelona-collaboratorium-for-modelling-and-predictive-biology-at-centre-for-genomic-regulation-crg-4496134152",
+    "status": "Not started"
+  },
+  {
+    "id": "4474721628",
+    "source": "LinkedIn",
+    "institution": "Back Market",
+    "title": "Senior Data Scientist ( Economist) - Supply",
+    "country": "France",
+    "score": 9,
+    "deadline": "2026-12-05",
+    "link": "https://fr.linkedin.com/jobs/view/senior-data-scientist-economist-supply-at-back-market-4474721628",
+    "status": "Not started"
+  },
+  {
+    "id": "4474721626",
+    "source": "LinkedIn",
+    "institution": "Back Market",
+    "title": "Senior Data Scientist ( Economist) - Supply",
+    "country": "France",
+    "score": 9,
+    "deadline": "2026-12-06",
+    "link": "https://fr.linkedin.com/jobs/view/senior-data-scientist-economist-supply-at-back-market-4474721626",
+    "status": "Not started"
+  },
+  {
+    "id": "4497352841",
+    "source": "LinkedIn",
+    "institution": "Erasmus University Rotterdam",
+    "title": "Assistant Professor in Humanitarian Studies",
+    "country": "Netherlands",
+    "score": 9,
+    "deadline": "2026-12-07",
+    "link": "https://nl.linkedin.com/jobs/view/assistant-professor-in-humanitarian-studies-at-erasmus-university-rotterdam-4497352841",
+    "status": "Not started"
+  },
+  {
+    "id": "4499258365",
+    "source": "LinkedIn",
+    "institution": "KEDGE Business School",
+    "title": "Associate or Senior Professor in Supply Chain Management, Logistics and Transportation Academic Director of ISLI Programs",
+    "country": "France",
+    "score": 9,
+    "deadline": "2026-12-07",
+    "link": "https://fr.linkedin.com/jobs/view/associate-or-senior-professor-in-supply-chain-management-logistics-and-transportation-academic-director-of-isli-programs-at-kedge-business-school-4499258365",
+    "status": "Not started"
+  },
+  {
+    "id": "4496411793",
+    "source": "LinkedIn",
+    "institution": "University of Lincoln",
+    "title": "Lecturer in Communications (SL028)",
+    "country": "United Kingdom",
+    "score": 9,
+    "deadline": "2026-12-07",
+    "link": "https://uk.linkedin.com/jobs/view/lecturer-in-communications-sl028-at-university-of-lincoln-4496411793",
+    "status": "Not started"
+  },
+  {
+    "id": "4498492779",
+    "source": "LinkedIn",
+    "institution": "Aalto University",
+    "title": "Postdoctoral Researcher \u2013SFQ Electronics for Superconducting Autonomous Quantum Processor",
+    "country": "Finland",
+    "score": 9,
+    "deadline": "2026-12-07",
+    "link": "https://fi.linkedin.com/jobs/view/postdoctoral-researcher-%E2%80%93sfq-electronics-for-superconducting-autonomous-quantum-processor-at-aalto-university-4498492779",
+    "status": "Not started"
+  },
+  {
+    "id": "4498423230",
+    "source": "LinkedIn",
+    "institution": "Aalto University",
+    "title": "Postdoctoral Researcher in Autonomous Superconducting Quantum Processors: Cryogenic Measurements and Readout",
+    "country": "Finland",
+    "score": 9,
+    "deadline": "2026-12-07",
+    "link": "https://fi.linkedin.com/jobs/view/postdoctoral-researcher-in-autonomous-superconducting-quantum-processors-cryogenic-measurements-and-readout-at-aalto-university-4498423230",
+    "status": "Not started"
+  },
+  {
+    "id": "4499294202",
+    "source": "LinkedIn",
+    "institution": "Liverpool School of Tropical Medicine",
+    "title": "Postdoctoral Research Associate",
+    "country": "United Kingdom",
+    "score": 9,
+    "deadline": "2026-12-07",
+    "link": "https://uk.linkedin.com/jobs/view/postdoctoral-research-associate-at-liverpool-school-of-tropical-medicine-4499294202",
     "status": "Not started"
   },
   {
@@ -18161,6 +19217,83 @@
     "status": "Not started"
   },
   {
+    "id": "4496570924",
+    "source": "LinkedIn",
+    "institution": "Alignerr",
+    "title": "Development Economist",
+    "country": "United Kingdom",
+    "score": 8,
+    "deadline": "2026-12-01",
+    "link": "https://uk.linkedin.com/jobs/view/development-economist-at-alignerr-4496570924",
+    "status": "Not started"
+  },
+  {
+    "id": "4496723934",
+    "source": "LinkedIn",
+    "institution": "IREC - Institut de Recerca en Energia de Catalunya",
+    "title": "R2 \u2013 Postdoctoral Position in Proton-Conducting Ceramic Materials, Cells and Stacks",
+    "country": "Spain",
+    "score": 8,
+    "deadline": "2026-12-01",
+    "link": "https://es.linkedin.com/jobs/view/r2-%E2%80%93-postdoctoral-position-in-proton-conducting-ceramic-materials-cells-and-stacks-at-irec-institut-de-recerca-en-energia-de-catalunya-4496723934",
+    "status": "Not started"
+  },
+  {
+    "id": "4496914444",
+    "source": "LinkedIn",
+    "institution": "Natural Resources Institute Finland / Luonnonvarakeskus",
+    "title": "Tutkija, postdoc, BONES-akatemiahanke",
+    "country": "Finland",
+    "score": 8,
+    "deadline": "2026-12-02",
+    "link": "https://fi.linkedin.com/jobs/view/tutkija-postdoc-bones-akatemiahanke-at-natural-resources-institute-finland-luonnonvarakeskus-4496914444",
+    "status": "Not started"
+  },
+  {
+    "id": "4497506980",
+    "source": "LinkedIn",
+    "institution": "Norwegian University of Science and Technology (NTNU)",
+    "title": "Researcher in Socio-Technical Fraud Systems",
+    "country": "Norway",
+    "score": 8,
+    "deadline": "2026-12-04",
+    "link": "https://no.linkedin.com/jobs/view/researcher-in-socio-technical-fraud-systems-at-norwegian-university-of-science-and-technology-ntnu-4497506980",
+    "status": "Not started"
+  },
+  {
+    "id": "4496461642",
+    "source": "LinkedIn",
+    "institution": "INSTITUT DE RECHERCHE POUR LE DEVELOPPEMENT",
+    "title": "Post-doctorant F/H",
+    "country": "France",
+    "score": 8,
+    "deadline": "2026-12-07",
+    "link": "https://fr.linkedin.com/jobs/view/post-doctorant-f-h-at-institut-de-recherche-pour-le-developpement-4496461642",
+    "status": "Not started"
+  },
+  {
+    "id": "4499266225",
+    "source": "LinkedIn",
+    "institution": "GBSB Global Business School",
+    "title": "Full-time University Lecturer \u2013 Strategy, Digital Transformation & Innovation",
+    "country": "Spain",
+    "score": 8,
+    "deadline": "2026-12-07",
+    "link": "https://es.linkedin.com/jobs/view/full-time-university-lecturer-%E2%80%93-strategy-digital-transformation-innovation-at-gbsb-global-business-school-4499266225",
+    "status": "Not started"
+  },
+  {
+    "id": "4499204892",
+    "source": "LinkedIn",
+    "institution": "Alignerr",
+    "title": "Development Economist",
+    "country": "United Kingdom",
+    "score": 8,
+    "deadline": "2026-12-07",
+    "link": "https://uk.linkedin.com/jobs/view/development-economist-at-alignerr-4499204892",
+    "status": "Not started"
+  },
+  {
     "id": "12698",
     "source": "EJM",
     "institution": "Universit\u00e9 Laval",
@@ -18257,6 +19390,17 @@
     "score": 7,
     "deadline": "2026-12-31",
     "link": "https://econjobmarket.org/positions/12554",
+    "status": "Not started"
+  },
+  {
+    "id": "13098",
+    "source": "EJM",
+    "institution": "University of Lisbon",
+    "title": "Assistant Professor Position in Management (any field) at ISEG - Lisbon",
+    "country": "Portugal",
+    "score": 7,
+    "deadline": "2027-01-04",
+    "link": "https://econjobmarket.org/positions/13098",
     "status": "Not started"
   },
   {
@@ -18829,6 +19973,17 @@
     "score": 6,
     "deadline": "2026-12-31",
     "link": "https://econjobmarket.org/positions/13092",
+    "status": "Not started"
+  },
+  {
+    "id": "13042",
+    "source": "EJME",
+    "institution": "LUISS Guido Carli",
+    "title": "Expression of Interest: Postdoctoral Research Position in Economics",
+    "country": "Italy",
+    "score": 6,
+    "deadline": "2026-12-31",
+    "link": "https://econjobmarket.org/positions/13042",
     "status": "Not started"
   },
   {
